@@ -21,3 +21,8 @@ Rscript run_sun2954.R
 ```
 
 The script writes the measurements, paired comparisons, and quality-control figures to `Sun2954_R_vertical_20`. See the [workflow notes](Appendix_A2_R_Workflow/README.txt) for details.
+
+## Licensing
+
+- The two R scripts, [`leaf_morphometrics.R`](Appendix_A2_R_Workflow/leaf_morphometrics.R) and [`run_sun2954.R`](Appendix_A2_R_Workflow/run_sun2954.R), are licensed under the [MIT License](LICENSE).
+- The calibrated TIFF image and both CSV files are licensed under [CC BY 4.0](LICENSE-DATA.md).
